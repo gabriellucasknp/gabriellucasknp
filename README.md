@@ -16,7 +16,6 @@ Cursando Sistemas de Informação na Cesar School.
 ### 🛠️ Stack Principal
 
 ![Java](https://img.shields.io/badge/Java-e76f51?style=flat&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-7c3aed?style=flat&logo=csharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3b82f6?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-0891b2?style=flat&logo=postgresql&logoColor=white)
 ![NoSQL](https://img.shields.io/badge/NoSQL-16a34a?style=flat&logo=mongodb&logoColor=white)
