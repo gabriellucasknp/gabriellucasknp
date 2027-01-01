@@ -10,6 +10,7 @@
 
 Atuo na interseção entre desenvolvimento de sistemas robustos e análise inteligente de dados — construindo desde APIs escaláveis até pipelines de machine learning em produção. Apaixonado por resolver problemas complexos com código limpo e dados bem estruturados.
 Cursando Sistemas de Informação na Cesar School.
+atualmente, Associate de Dados e Analytics na PwC Brasil
 
 ---
 
